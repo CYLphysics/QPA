@@ -16,7 +16,8 @@ cd QPA
 conda create --name qpa python=3.9 -y 
 conda activate qpa
 pip install qiskit==0.45.0 qiskit_ibm_runtime==0.16.0 qiskit-aer==0.13.0 transformers==4.20.0 datasets
-git clone https://github.com/mit-han-lab/torchquantum.git
+wget https://github.com/mit-han-lab/torchquantum/releases/download/v0.1.7/torchquantum-0.1.7.tar.gz
+tar -xzvf torchquantum-0.1.7.tar.gz && mv torchquantum-0.1.7 torchquantum
 cd torchquantum && pip install --editable . && cd ..
 ```
 We use the [TorchQuantum](https://github.com/mit-han-lab/torchquantum/tree/main) as the computational backend of quantum simulation.
